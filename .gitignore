@@ -1,0 +1,14 @@
+node_modules/
+.idea/
+.vscode/
+*.log
+*.txt
+
+# Allure reporting
+allure-results/
+allure-report/
+.tmp/
+
+logs/
+basic-commands.txt
+*.apk
